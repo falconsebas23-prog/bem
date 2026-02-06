@@ -1,0 +1,81 @@
+/* Definición de colores para personalizar fácilmente */
+:root {
+    --bg-color: #f0f2f5;
+    --card-bg: #ffffff;
+    --title-color: #2d3436;
+    --shoes-color: #ff7675;    /* Rojo suave */
+    --pants-color: #74b9ff;    /* Azul brillante */
+    --accent-color: #55efc4;   /* Verde menta */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* El contenedor principal */
+.Closet {
+    background-color: var(--card-bg);
+    width: 100%;
+    max-width: 450px;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+}
+
+.closet_title {
+    text-align: center;
+    color: var(--title-color);
+    font-size: 2rem;
+    margin-bottom: 25px;
+    background: linear-gradient(to right, #6a11cb 0%, #2575fc 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Estilo para la sección de Zapatos */
+.closet_shoes-title {
+    color: var(--shoes-color);
+    font-size: 1.4rem;
+    margin-top: 20px;
+    border-bottom: 2px dashed var(--shoes-color);
+    padding-bottom: 5px;
+}
+
+/* Estilo para los items (puedes jugar con los colores aquí) */
+.closet_shoes-item {
+    background: #fff;
+    border: 2px solid #eee;
+    margin: 10px 0;
+    padding: 15px;
+    border-radius: 12px;
+    font-weight: 600;
+    color: #555;
+    transition: all 0.3s ease;
+    display: flex;
+    justify-content: space-between;
+}
+
+/* Efecto Hover con colores */
+.closet_shoes-item:hover {
+    transform: scale(1.03);
+    border-color: var(--pants-color);
+    box-shadow: 0 5px 15px rgba(116, 185, 255, 0.3);
+    color: var(--pants-color);
+}
+
+/* Diferenciador visual rápido */
+.closet_shoes-item::after {
+    content: '✨';
+}
