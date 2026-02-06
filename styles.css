@@ -1,81 +1,67 @@
-/* Definición de colores para personalizar fácilmente */
-:root {
-    --bg-color: #f0f2f5;
-    --card-bg: #ffffff;
-    --title-color: #2d3436;
-    --shoes-color: #ff7675;    /* Rojo suave */
-    --pants-color: #74b9ff;    /* Azul brillante */
-    --accent-color: #55efc4;   /* Verde menta */
-}
-
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: 'Poppins', sans-serif;
-}
-
+/* Estilos Globales */
 body {
-    background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
-    min-height: 100vh;
+    background-color: #1a1a2e; /* Fondo azul muy oscuro */
+    color: #ffffff;
+    padding: 40px;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.house {
     display: flex;
-    justify-content: center;
-    align-items: center;
+    flex-direction: column; /* Organiza las habitaciones una debajo de otra */
+    gap: 30px;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* Estilo base para todos los bloques */
+.kitchen, .bedroom, .livingroom {
     padding: 20px;
-}
-
-/* El contenedor principal */
-.Closet {
-    background-color: var(--card-bg);
-    width: 100%;
-    max-width: 450px;
-    padding: 30px;
-    border-radius: 20px;
-    box-shadow: 0 15px 35px rgba(0,0,0,0.1);
-}
-
-.closet_title {
-    text-align: center;
-    color: var(--title-color);
-    font-size: 2rem;
-    margin-bottom: 25px;
-    background: linear-gradient(to right, #6a11cb 0%, #2575fc 100%);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-}
-
-/* Estilo para la sección de Zapatos */
-.closet_shoes-title {
-    color: var(--shoes-color);
-    font-size: 1.4rem;
-    margin-top: 20px;
-    border-bottom: 2px dashed var(--shoes-color);
-    padding-bottom: 5px;
-}
-
-/* Estilo para los items (puedes jugar con los colores aquí) */
-.closet_shoes-item {
-    background: #fff;
-    border: 2px solid #eee;
-    margin: 10px 0;
-    padding: 15px;
-    border-radius: 12px;
-    font-weight: 600;
-    color: #555;
-    transition: all 0.3s ease;
+    border-radius: 15px;
     display: flex;
-    justify-content: space-between;
+    flex-direction: column; /* Organiza los items hacia abajo */
+    gap: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
 }
 
-/* Efecto Hover con colores */
-.closet_shoes-item:hover {
-    transform: scale(1.03);
-    border-color: var(--pants-color);
-    box-shadow: 0 5px 15px rgba(116, 185, 255, 0.3);
-    color: var(--pants-color);
+/* --- BLOQUE KITCHEN (Naranja Neón) --- */
+.kitchen { border: 2px solid #ff9e00; }
+.kitchen__title { color: #ff9e00; margin-bottom: 10px; text-transform: uppercase; }
+.kitchen__item {
+    background: rgba(255, 158, 0, 0.1);
+    padding: 12px;
+    border-radius: 8px;
+    border-left: 4px solid #ff9e00;
 }
 
-/* Diferenciador visual rápido */
-.closet_shoes-item::after {
-    content: '✨';
+/* --- BLOQUE BEDROOM (Morado Eléctrico) --- */
+.bedroom { border: 2px solid #9d4edd; }
+.bedroom__title { color: #9d4edd; margin-bottom: 10px; text-transform: uppercase; }
+.bedroom__item {
+    background: rgba(157, 78, 221, 0.1);
+    padding: 12px;
+    border-radius: 8px;
+}
+/* Modificador Big */
+.bedroom__item--big {
+    font-size: 1.3rem;
+    background: rgba(157, 78, 221, 0.3);
+    border: 1px dashed #9d4edd;
+}
+
+/* --- BLOQUE LIVINGROOM (Cian/Verde Agua) --- */
+.livingroom { border: 2px solid #00f5d4; }
+.livingroom__title { color: #00f5d4; margin-bottom: 10px; text-transform: uppercase; }
+.livingroom__item {
+    background: rgba(0, 245, 212, 0.1);
+    padding: 12px;
+    border-radius: 8px;
+}
+/* Modificador New */
+.livingroom__item--new {
+    border: 1px solid #00f5d4;
+    font-style: italic;
+}
+.livingroom__item--new::after {
+    content: " ✨";
 }
